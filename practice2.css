@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Emilys+Candy&family=Great+Vibes&family=Mea+Culpa&family=Oooh+Baby&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+body {
+    font-family: "Indie Flower", cursive;
+}
+
+:root {
+    --f-color: rgb(231, 213, 192);
+    --main-color: blue;
+
+}
+
+ul {
+    list-style: none;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+
+}
+
+nav {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: space-between;
+    width: 60%;
+
+
+
+}
+
+.f {
+    display: flex;
+    list-style: none;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+
+
+}
+
+.f li a:hover {
+    color: var(--main-color);
+}
+
+.s {
+    list-style: none;
+}
+
+li a {
+    text-decoration: none;
+    flex-direction: row;
+    color: rgba(54, 52, 52, 0.658);
+}
+
+.submit {
+    padding: 10px;
+    border: 1px solid var(--main-color);
+    background-color: var(--main-color);
+    color: antiquewhite;
+    border-radius: 20px;
+}
+
+.submit:hover {
+    border: rgba(0, 0, 255, 0.397);
+
+}
+
+.reset {
+    padding: 10px;
+    border: 1px solid rgb(245, 239, 231);
+    background-color: rgb(245, 239, 231);
+    color: var(--main-color);
+    border-radius: 20px;
+
+}
+
+.reset:hover {
+    border: rgba(245, 239, 231, 0.466);
+
+}
+
+main {
+    display: flex;
+    align-items: center;
+
+}
+
+.img {
+    width: 60%
+}
+
+
+.b {
+    display: flex;
+    gap: 10px;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px;
+    padding: 10px;
+}
+
+.o {
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    background-color: var(--f-color);
+    padding: 10px;
+    border: 1px solid black;
+    box-shadow: 3px 3px 7px black;
+    align-items: center;
+}
+.o h2,p,ul{
+    padding: 10px;
+}
+
+.o ul {
+margin-left: 40px;
+}
+
+
+.but {
+    width: 25%;
+    padding: 10px;
+    border: 1px solid var(--main-color);
+    background-color: var(--main-color);
+    color: antiquewhite;
+    border-radius: 20px;
+
+}
+
+.but:hover {
+    border: rgba(0, 0, 255, 0.452);
+
+}
